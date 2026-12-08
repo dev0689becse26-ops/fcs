@@ -1,0 +1,31 @@
+# ==========================================
+# PRACTICAL 11: Cloud Virtual Machine & Linux Ops
+# ==========================================
+
+# --- Optional CLI commands to create/connect to a GCP VM Instance ---
+# gcloud compute instances create linux-vm-1 \
+#     --zone=us-central1-a \
+#     --machine-type=e2-micro \
+#     --image-family=ubuntu-2204-lts \
+#     --image-project=ubuntu-os-cloud
+
+# Connect via SSH:
+# gcloud compute ssh linux-vm-1 --zone=us-central1-a
+
+# --- Step 5: Basic Linux Operations performed inside the Cloud VM ---
+uname -a
+lsb_release -a
+whoami
+hostname
+pwd
+mkdir cloud_test
+cd cloud_test
+echo "Running on Cloud VM" > cloud_info.txt
+cat cloud_info.txt
+free -h
+df -h
+uptime
+
+# --- Step 6: Stop or Delete VM when finished ---
+# gcloud compute instances stop linux-vm-1 --zone=us-central1-a
+# gcloud compute instances delete linux-vm-1 --zone=us-central1-a

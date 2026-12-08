@@ -1,0 +1,77 @@
+# ==========================================
+# PRACTICAL 4: Basic & User Status Commands
+# ==========================================
+
+# 1. su (Switch User)
+su
+
+# 2. sudo (Superuser Do)
+sudo
+sudo apt update
+
+# 3. man (Manual Pages)
+man man
+man ls
+
+# 4. help (Shell built-in help)
+help
+help cd
+
+# 5. history (Command history)
+history
+
+# 6. who (Currently logged in users)
+who
+
+# 7. whoami (Current effective username)
+whoami
+
+# 8. id (User and group IDs)
+id
+
+# 9. uname (System information)
+uname
+uname -a
+uname -s
+uname -v
+uname -r
+uname -p
+uname -o
+
+# 10. uptime (System running duration & load averages)
+uptime
+uptime -p
+uptime -h
+uptime -s
+
+# 11. free (Memory usage)
+free
+free -h
+
+# 12. tty (Terminal file name)
+tty
+
+# 13. cal (Calendar)
+cal
+cal December 2008
+cal 2008
+
+# 14. date (System date and time)
+date
+date "+%d/%m/%y"
+date "+%H : %M : %S"
+date "+%y"
+date "+%B"
+date "+%A"
+date -d "Tomorrow"
+date -d "Yesterday"
+date -d "Month ago"
+
+# 15. hostname (System computer name)
+hostname
+
+# 16. reboot (Restart system)
+# sudo reboot
+
+# 17. clear (Clear terminal screen)
+clear

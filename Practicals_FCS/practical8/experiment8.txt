@@ -1,0 +1,44 @@
+# ==========================================
+# PRACTICAL 8: Basic Linux CLI Operations
+# ==========================================
+
+# 1. pwd: Print present working directory
+pwd
+
+# 2. mkdir: Create directories (-p for nested)
+mkdir lab8_dir
+mkdir -p lab8_dir/sub1/sub2
+
+# 3. cd: Change working directory
+cd lab8_dir
+cd ..
+
+# 4. ls: List contents of directory
+ls
+ls -la lab8_dir
+
+# 5. cp: Copy files and directories
+touch sample.txt
+cp sample.txt lab8_dir/sample_copy.txt
+cp -r lab8_dir lab8_dir_backup
+
+# 6. mv: Move or rename files and directories
+mv sample.txt renamed_sample.txt
+mv renamed_sample.txt lab8_dir/
+
+# 7. rm: Remove files and directories
+rm lab8_dir/sample_copy.txt
+rm -r lab8_dir_backup
+
+# 8. cat: Display contents of a file
+echo "Sample text content" > lab8_dir/info.txt
+cat lab8_dir/info.txt
+
+# 9. man: Display manual pages
+man mkdir
+
+# 10. help: Display help for built-in shell commands
+help pwd
+
+# 11. whatis: Display one-line description of a command
+whatis cp

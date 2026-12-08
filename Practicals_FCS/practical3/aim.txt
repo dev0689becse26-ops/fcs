@@ -1,0 +1,9 @@
+Lab No.: 5-6
+Course Outcome (CO): CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- http://litux.nl/Reference/Books/7213/ddu0082.html
+- https://www.youtube.com/watch?v=YHFzr-akOas
+
+Aim / Experiment:
+Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options

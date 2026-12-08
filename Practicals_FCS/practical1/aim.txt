@@ -1,0 +1,12 @@
+Lab No.: 1-2
+Course Outcome (CO): CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- https://ubuntu.com/tutorials/install-ubuntu-server#1-overview
+- https://www.youtube.com/watch?v=oLjN6jAg-sY
+
+Aim / Experiment:
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping in Linux
+d) Automating the execution using Makefile

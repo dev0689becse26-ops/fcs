@@ -1,0 +1,8 @@
+Lab No.: 24-25
+Course Outcome (CO): CO4, CO5
+TLM: Discussion, Demonstration method, Questioning Demonstration
+Web References/Audio-Video:
+- https://cloud.google.com/compute/docs/instances/create-start-instance
+
+Aim / Experiment:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.

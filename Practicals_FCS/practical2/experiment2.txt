@@ -1,0 +1,55 @@
+# ==========================================
+# PRACTICAL 2: Basic Commands of Linux OS
+# ==========================================
+
+# 1) ls command (List directory contents)
+ls
+ls new
+ls /
+ls ..
+ls ../..
+ls -l
+ls -a
+ls -s
+ls -d */
+ls -l > new2.txt
+
+# 2) cd command (Change directory)
+cd new
+cd
+cd ..
+cd /
+
+# 3) cp command (Copy files and directories)
+cp newfile.txt new.txt
+cp new1.txt new2.txt mantu
+cp new2.txt newfile2.txt
+cp -i new2.txt mantu
+cp -r mantu mantu1.txt
+
+# 4) mv command (Move or rename files and directories)
+mv new2.txt newfile2.txt
+mv new.txt new3.txt
+mv new1.txt newdir
+mv -i new1.txt newdir
+mv newdir newdir2
+
+# 5) rm command (Remove files and directories)
+rm new3.txt
+rm -r mantu1.txt
+rm -i newfile.txt
+
+# 6) cat command (Create, view, and concatenate files)
+cat > file.txt
+cat file.txt
+cat file.txt file2.txt
+
+# 7) less command (View file one page at a time)
+cd Desktop
+less numbers.txt
+
+# 8) whereis command (Locate binary, source, and manual page)
+whereis mkdir
+
+# 9) whatis command (One-line command description)
+whatis ls

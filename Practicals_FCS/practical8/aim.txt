@@ -1,0 +1,9 @@
+Lab No.: 17-19
+Course Outcome (CO): CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- https://minnie.tuhs.org/CompArch/Labs/week9.html
+- https://www.cse.iitb.ac.in/~mythili/os/iitb_slides/memory-syscall.pdf
+
+Aim / Experiment:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.

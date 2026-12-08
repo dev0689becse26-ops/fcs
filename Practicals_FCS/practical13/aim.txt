@@ -1,0 +1,9 @@
+Lab No.: 29-30
+Course Outcome (CO): CO2, CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- https://linuxcommandlibrary.com/man/top
+- https://man7.org/linux/man-pages/man1/vmstat.1.html
+
+Aim / Experiment:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat and free

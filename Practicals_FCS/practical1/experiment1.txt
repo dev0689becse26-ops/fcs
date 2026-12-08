@@ -1,0 +1,74 @@
+# ==========================================
+# PRACTICAL 1: GCC, Time Stamping & Makefile
+# ==========================================
+
+# --- Part (b): Introduction to GCC Compiler ---
+mkdir new
+cd new
+nano hello.c
+
+# [hello.c content]
+# #include <stdio.h>
+# int main() {
+#     printf("Hello\nThis is a C programme\n");
+#     return 0;
+# }
+
+gcc hello.c -o C
+./C
+
+# --- Part (c): Time Stamping in Linux ---
+cd Desktop
+touch newfile.txt
+stat newfile.txt
+cat newfile.txt
+stat newfile.txt
+
+# Update modification timestamp only
+touch -m demo.txt
+stat demo.txt
+
+# Update access timestamp only
+touch -a demo.txt
+stat demo.txt
+
+# --- Part (d): Automating execution using Makefile ---
+# Files required: header.h, main.c, hello.c, add.c, makefile
+
+# [header.h]
+# void hello();
+# int add(int a, int b);
+
+# [hello.c]
+# #include <stdio.h>
+# #include "header.h"
+# void hello() {
+#     printf("I am in hello.c\n");
+# }
+
+# [add.c]
+# #include <stdio.h>
+# #include "header.h"
+# int add(int a, int b) {
+#     return a + b;
+# }
+
+# [main.c]
+# #include <stdio.h>
+# #include "header.h"
+# int main() {
+#     printf("I am in main.c\n");
+#     printf("Calling hello function.\n");
+#     hello();
+#     printf("Calling add function.\n");
+#     printf("The sum is %d.\n", add(5, 3));
+#     printf("Back in main.\n");
+#     return 0;
+# }
+
+# [makefile]
+# ff: main.c hello.c add.c header.h
+# 	gcc main.c hello.c add.c -o ff
+
+make
+./ff

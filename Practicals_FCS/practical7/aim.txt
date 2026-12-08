@@ -1,0 +1,8 @@
+Lab No.: 14-16
+Course Outcome (CO): CO5
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+
+Aim / Experiment:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.

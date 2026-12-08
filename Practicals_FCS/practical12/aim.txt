@@ -1,0 +1,8 @@
+Lab No.: 26-28
+Course Outcome (CO): CO5
+TLM: Discussion, Demonstration method, Questioning Demonstration
+Web References/Audio-Video:
+- https://www.vmware.com/topics/glossary/content/virtualization.html
+
+Aim / Experiment:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.

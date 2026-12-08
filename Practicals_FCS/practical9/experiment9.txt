@@ -1,0 +1,28 @@
+# ==========================================
+# PRACTICAL 9: GitHub & Remote Synchronization
+# ==========================================
+
+# Step 1: Create a repository on GitHub (via browser)
+
+# Step 2: Create a local repository and make a commit
+mkdir github-sync-demo
+cd github-sync-demo
+git init
+echo "# GitHub Sync Demo" > README.md
+git add README.md
+git commit -m "Initial commit"
+
+# Step 3: Connect the local repository to the remote and push
+git branch -M main
+git remote add origin https://github.com/<username>/<repository-name>.git
+git remote -v
+git push -u origin main
+
+# Step 4: Verify files on GitHub (via browser)
+
+# Step 5: Edit README.md on GitHub and pull changes into local repository
+git pull origin main
+
+# Step 6: Clone the repository into another folder
+cd ..
+git clone https://github.com/<username>/<repository-name>.git cloned-repo

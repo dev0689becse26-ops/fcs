@@ -1,0 +1,23 @@
+# ==========================================
+# PRACTICAL 3: Directory-oriented Commands
+# ==========================================
+
+# 1) cd command (Change Directory)
+cd new          # Change to specific directory 'new'
+cd              # Change to user's home directory
+cd ..           # Move up one directory (parent directory)
+cd /            # Change to root directory
+
+# 2) pwd command (Print Working Directory)
+cd Desktop
+pwd
+
+# 3) mkdir command (Make Directory)
+mkdir os-practical
+mkdir -p os/practical/etc   # Create nested directories
+ls
+
+# 4) rmdir command (Remove Empty Directory)
+rmdir os-practical
+rmdir -p os/practical/etc   # Remove directory and its empty parent directories
+ls

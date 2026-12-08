@@ -1,0 +1,54 @@
+# ==========================================
+# PRACTICAL 6: Memory Management & Allocation
+# ==========================================
+
+# --- Linux Memory Management Commands ---
+free
+free -h
+vmstat
+vmstat 1 3
+vmstat -s
+
+# --- C Program: Allocating memory using sbrk() and malloc() ---
+# Commands:
+# touch mem_alloc.c
+# gcc mem_alloc.c -o mem_alloc
+# ./mem_alloc
+
+/* mem_alloc.c */
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+
+int main() {
+    // 1. Demonstrating sbrk()
+    void *initial_brk = sbrk(0);
+    printf("Initial program break: %p\n", initial_brk);
+
+    // Increase program break by 4096 bytes (1 page)
+    if (sbrk(4096) == (void *)-1) {
+        perror("sbrk failed");
+        return 1;
+    }
+    void *new_brk = sbrk(0);
+    printf("Program break after sbrk(4096): %p\n", new_brk);
+
+    // 2. Demonstrating malloc() and free()
+    int n = 5;
+    int *arr = (int *)malloc(n * sizeof(int));
+    if (arr == NULL) {
+        perror("malloc failed");
+        return 1;
+    }
+
+    printf("Memory allocated via malloc at address: %p\n", (void *)arr);
+    for (int i = 0; i < n; i++) {
+        arr[i] = (i + 1) * 10;
+        printf("arr[%d] = %d\n", i, arr[i]);
+    }
+
+    free(arr);
+    printf("Allocated heap memory freed.\n");
+
+    return 0;
+}

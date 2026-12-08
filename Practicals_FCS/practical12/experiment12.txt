@@ -1,0 +1,16 @@
+# ==========================================
+# PRACTICAL 12: Virtualization & Guest OS Commands
+# ==========================================
+
+# Steps 1-6: Install VirtualBox on host, download Ubuntu ISO, create VM,
+# allocate RAM & CPU, create Virtual Hard Disk (VDI), and install Ubuntu.
+
+# --- Step 7: Commands executed inside the Guest OS terminal ---
+uname -a
+free -h
+lscpu
+lsblk
+df -h
+hostname
+whoami
+uptime

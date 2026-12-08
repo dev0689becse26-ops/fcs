@@ -1,0 +1,8 @@
+Lab No.: 22-23
+Course Outcome (CO): CO5
+TLM: Discussion, Demonstration method, Questioning Demonstration
+Web References/Audio-Video:
+- https://aws.amazon.com/types-of-cloud-computing/
+
+Aim / Experiment:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.

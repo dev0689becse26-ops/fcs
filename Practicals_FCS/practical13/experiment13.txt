@@ -1,0 +1,28 @@
+# ==========================================
+# PRACTICAL 13: System Performance Monitoring
+# ==========================================
+
+# 1. top: Live view of running processes, CPU, and memory usage (press 'q' to quit)
+top
+top -n 1 -b | head -n 20
+
+# 2. free: Display free and used RAM & swap memory
+free
+free -h
+free -m
+
+# 3. vmstat: Report virtual memory, process, and CPU statistics
+vmstat
+vmstat 1 5
+vmstat -s
+
+# 4. iostat: Report CPU and disk I/O statistics
+# Install sysstat if not already installed:
+sudo apt update && sudo apt install -y sysstat
+iostat
+iostat -xz 1 3
+
+# 5. htop: Interactive process viewer (press 'q' or F10 to quit)
+# Install htop if not already installed:
+sudo apt install -y htop
+htop

@@ -1,0 +1,9 @@
+Lab No.: 3-4
+Course Outcome (CO): CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- http://tldp.org/LDP/abs/html/basic.html
+- https://www.youtube.com/watch?v=YHFzr-akOas
+
+Aim / Experiment:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options

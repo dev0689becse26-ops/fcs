@@ -1,0 +1,8 @@
+Lab No.: 7-8
+Course Outcome (CO): CO4
+TLM: Discussion, Demonstration method, Questioning
+Web References/Audio-Video:
+- https://www.geeksforgeeks.org/linux-unix/basic-linux-commands
+
+Aim / Experiment:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
